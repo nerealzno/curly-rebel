@@ -1,0 +1,172 @@
+/* ══════════════════════════════════════════════════
+   DashboardLayout
+══════════════════════════════════════════════════ */
+
+.dash-shell {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  background: var(--surface-container-low);
+}
+
+.dash-main {
+  flex: 1;
+  padding-top: var(--spacing-lg);
+  padding-bottom: var(--spacing-xl);
+}
+
+/* ── Header ────────────────────────────────────── */
+.dash-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.dash-title {
+  font-size: clamp(1.5rem, 3vw, 2rem);
+  font-weight: 800;
+  color: var(--on-surface);
+}
+
+.dash-subtitle {
+  font-size: 0.95rem;
+  color: var(--on-surface-variant);
+  margin-top: 0.25rem;
+}
+
+.dash-logout-btn {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  background: white;
+  border: 1px solid var(--outline-variant);
+  color: var(--on-surface-variant);
+  border-radius: var(--radius-full);
+  padding: 0.5rem 1.1rem;
+  font-size: 0.85rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all var(--transition-fast);
+  font-family: var(--font-body);
+  flex-shrink: 0;
+}
+.dash-logout-btn:hover {
+  background: #fdecea;
+  border-color: #ef9a9a;
+  color: #c62828;
+}
+
+/* ── Wavy divider ──────────────────────────────── */
+.wavy-divider {
+  width: 100%;
+  height: 20px;
+  background-image: url('data:image/svg+xml;utf8,<svg viewBox="0 0 100 20" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg"><path d="M0,10 Q25,20 50,10 T100,10" fill="none" stroke="%23FFE4FA" stroke-width="2"/></svg>');
+  background-size: 100px 20px;
+  margin: var(--spacing-md) 0 var(--spacing-lg);
+}
+
+/* ── Body layout ───────────────────────────────── */
+.dash-body {
+  display: grid;
+  grid-template-columns: 260px 1fr;
+  gap: 2rem;
+  align-items: start;
+}
+
+/* ── Sidebar ───────────────────────────────────── */
+.dash-sidebar {
+  position: sticky;
+  top: 100px;
+}
+
+.dash-profile-summary {
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+  padding: 0 0.5rem 1.5rem;
+  border-bottom: 1px solid var(--outline-variant);
+  margin-bottom: 1rem;
+}
+
+.dash-avatar {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: var(--tertiary);
+  color: white;
+  font-weight: 800;
+  font-size: 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.dash-user-name {
+  font-weight: 700;
+  font-size: 0.95rem;
+  color: var(--on-surface);
+}
+
+.dash-member-since {
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  color: var(--on-surface-variant);
+}
+
+/* ── Nav ───────────────────────────────────────── */
+.dash-nav {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.dash-nav-item {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.75rem 1rem;
+  border-radius: var(--radius-full);
+  color: var(--on-surface-variant);
+  font-size: 0.9rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition: all var(--transition-fast);
+}
+.dash-nav-item:hover {
+  background: var(--surface-container);
+  color: var(--on-surface);
+  transform: translateX(4px);
+}
+.dash-nav-item.active {
+  background: var(--primary-container);
+  color: var(--on-primary-container);
+}
+
+/* ── Content ───────────────────────────────────── */
+.dash-content {
+  min-width: 0;
+}
+
+/* ── Responsive ────────────────────────────────── */
+@media (max-width: 900px) {
+  .dash-body {
+    grid-template-columns: 1fr;
+  }
+  .dash-sidebar {
+    position: static;
+  }
+  .dash-nav {
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+  }
+  .dash-nav-item {
+    border-radius: var(--radius-full);
+    padding: 0.5rem 1rem;
+    font-size: 0.8rem;
+  }
+  .dash-nav-item:hover { transform: none; }
+}

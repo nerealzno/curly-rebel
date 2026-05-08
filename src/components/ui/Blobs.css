@@ -1,0 +1,33 @@
+.blob {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(80px);
+  z-index: 0;
+  pointer-events: none;
+  opacity: 0.6;
+  animation: float 20s infinite ease-in-out alternate;
+}
+
+.blob-primary {
+  background-color: var(--primary-container);
+}
+
+.blob-secondary {
+  background-color: var(--secondary-container);
+}
+
+.blob-tertiary {
+  background-color: var(--tertiary-container);
+}
+
+@keyframes float {
+  0% {
+    transform: translate(0, 0) scale(1);
+  }
+  50% {
+    transform: translate(5%, 5%) scale(1.05);
+  }
+  100% {
+    transform: translate(-5%, -5%) scale(0.95);
+  }
+}

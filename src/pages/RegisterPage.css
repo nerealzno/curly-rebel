@@ -1,0 +1,139 @@
+.register-page {
+  display: flex;
+  flex: 1;
+  width: 100%;
+}
+
+.register-visual {
+  flex: 1;
+  background-color: var(--surface-container);
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+}
+
+.visual-content {
+  position: relative;
+  z-index: 10;
+  padding: var(--spacing-xl);
+  text-align: right;
+}
+
+.register-form-container {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--spacing-lg);
+  background-color: var(--surface);
+}
+
+.register-card {
+  width: 100%;
+  max-width: 480px;
+}
+
+.register-form {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-sm);
+}
+
+.login-prompt {
+  color: var(--on-surface-variant);
+  font-size: 14px;
+}
+
+.login-prompt a {
+  color: var(--primary);
+  font-weight: 700;
+}
+
+.register-name-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.75rem;
+}
+
+.input-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+.input-group label {
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--on-surface-variant);
+  letter-spacing: 0.03em;
+}
+.input-group input {
+  padding: 0.7rem 1rem;
+  border: 1px solid var(--outline-variant);
+  border-radius: var(--radius-sm);
+  font-size: 0.9rem;
+  font-family: var(--font-body);
+  background: white;
+  transition: border-color 0.2s;
+  width: 100%;
+}
+.input-group input:focus {
+  outline: none;
+  border-color: var(--primary);
+}
+
+.register-submit-btn {
+  width: 100%;
+  padding: 0.85rem;
+  background: var(--primary);
+  color: var(--on-primary);
+  border: none;
+  border-radius: var(--radius-sm);
+  font-size: 1rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: opacity 0.2s;
+  font-family: var(--font-body);
+}
+.register-submit-btn:hover:not(:disabled) { opacity: 0.88; }
+.register-submit-btn:disabled { opacity: 0.6; cursor: not-allowed; }
+
+.register-error {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  background: #fdecea;
+  color: #c62828;
+  border-radius: var(--radius-sm);
+  padding: 0.6rem 1rem;
+  font-size: 0.85rem;
+  font-weight: 600;
+  margin-top: 1rem;
+}
+
+.checkbox-label {
+  gap: 8px;
+  font-size: 14px;
+  color: var(--on-surface-variant);
+  cursor: pointer;
+}
+
+.back-link {
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--on-surface-variant);
+}
+.subtitle {
+  color: var(--on-surface-variant);
+  font-size: 16px;
+  margin-top: 8px;
+}
+
+@media (max-width: 992px) {
+  .desktop-only { display: none; }
+}
+@media (max-width: 480px) {
+  .register-name-row { grid-template-columns: 1fr; }
+}
+

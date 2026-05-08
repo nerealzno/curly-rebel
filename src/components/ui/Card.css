@@ -1,0 +1,24 @@
+.card {
+  background-color: var(--surface-container-highest);
+  border-radius: var(--radius-lg);
+  padding: var(--spacing-md);
+  position: relative;
+  overflow: hidden;
+  border: 1px solid transparent;
+  transition: transform var(--transition-fast), box-shadow var(--transition-fast), border-color var(--transition-fast);
+}
+
+.card-hoverable:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-md);
+  border-color: var(--primary-container);
+}
+
+.card-accent {
+  background-color: var(--secondary-container);
+  color: var(--on-secondary-container);
+}
+
+.card-accent:hover {
+  border-color: var(--on-secondary-container);
+}

@@ -1,0 +1,36 @@
+.input-group {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-xs);
+  width: 100%;
+}
+
+.input-group label {
+  font-family: var(--font-body);
+  font-weight: 700;
+  font-size: 14px;
+  color: var(--on-surface-variant);
+  margin-left: 16px;
+}
+
+.input-field {
+  width: 100%;
+  padding: 16px 24px;
+  border-radius: var(--radius-full);
+  border: 1.5px solid var(--outline-variant);
+  background: var(--surface-container-lowest);
+  font-family: inherit;
+  font-size: 16px;
+  color: var(--on-surface);
+  transition: all var(--transition-fast);
+}
+
+.input-field:focus {
+  outline: none;
+  border-color: var(--tertiary);
+  box-shadow: 0 0 0 4px var(--tertiary-container);
+}
+
+.input-field::placeholder {
+  color: var(--outline-variant);
+}
